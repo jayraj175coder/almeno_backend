@@ -1,0 +1,8 @@
+txn_id,date,merchant,amount,currency,status,category,account_id,notes
+T001,15-03-2024,Swiggy,₹450,inr,success,,ACC1,food order
+T002,2024/03/16,Amazon,$25.50,usd,success,Shopping,ACC1,online purchase
+T003,17-03-2024,Ola,₹320,inr,success,Transport,ACC2,ride
+T004,2024/03/18,Swiggy,$12.00,usd,success,,ACC2,usd swiggy anomaly
+T005,19-03-2024,IRCTC,₹1500,inr,success,Travel,ACC1,train ticket
+T006,20-03-2024,Unknown Store,₹9000,inr,success,,ACC1,large purchase
+T007,15-03-2024,Swiggy,₹450,inr,success,,ACC1,duplicate row
